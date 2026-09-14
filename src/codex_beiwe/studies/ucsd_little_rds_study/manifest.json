@@ -1,0 +1,27 @@
+{
+  "study_name": "UCSD Little RDS Study",
+  "study_id": "5a3a862503d3c42e3217bb90",
+  "study_slug": "ucsd_little_rds_study",
+  "settings": "UCSD_Little_RDS_Study_surveys_and_settings.json",
+  "intervention": "5a3a862503d3c42e3217bb90_intervention_data.json",
+  "history": "5a3a862503d3c42e3217bb90_surveys_history_data.json",
+  "timezone": "America/New_York",
+  "time_start": "2016-03-01",
+  "time_end": "2026-07-26",
+  "streams": [
+    "survey_answers",
+    "survey_timings"
+  ],
+  "config_paths": {
+    "settings": "/Users/stellenshun.li/Desktop/Harvard/Thesis/src/codex_beiwe/studies/ucsd_little_rds_study/config/study_settings.json",
+    "intervention": "/Users/stellenshun.li/Desktop/Harvard/Thesis/src/codex_beiwe/studies/ucsd_little_rds_study/config/interventions.json",
+    "history": "/Users/stellenshun.li/Desktop/Harvard/Thesis/src/codex_beiwe/studies/ucsd_little_rds_study/config/survey_edits_history.json"
+  },
+  "status": "complete",
+  "excluded_analyses": [
+    "gps",
+    "communication",
+    "accelerometer",
+    "survey_quality"
+  ]
+}

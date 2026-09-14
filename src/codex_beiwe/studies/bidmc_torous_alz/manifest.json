@@ -1,0 +1,6 @@
+{
+  "study_name": "BIDMC Torous ALZ",
+  "study_id": "5a70aff503d3c468907c2f91",
+  "status": "configuration_pending",
+  "required_files": ["study_settings.json", "interventions.json", "survey_edits_history.json"]
+}

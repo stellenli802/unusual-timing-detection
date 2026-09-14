@@ -1,0 +1,22 @@
+survey_id,version_index,archive_start,change_type,question_id,field,old_value,new_value
+3o9neibKS3GHV7JGneUKsyQY,1,2021-03-08T13:48:00.801277+00:00,baseline,,,,
+3o9neibKS3GHV7JGneUKsyQY,2,2021-03-08T13:52:38.805354+00:00,no_change,,,,
+56fc00f61206f75acc14e3f2,1,2020-11-24T03:13:24.941970+00:00,baseline,,,,
+571e60841206f7280a92d039,1,2020-11-24T03:13:24.422656+00:00,baseline,,,,
+5734c7a01206f711bfc94141,1,2018-05-23T00:01:56.208633+00:00,baseline,,,,
+5734c7a01206f711bfc94141,2,2018-08-04T22:12:24.438601+00:00,no_change,,,,
+5734c9891206f711bfc9420c,1,2020-11-24T03:13:25.047358+00:00,baseline,,,,
+5734d2321206f711bfc942b3,1,2020-11-24T03:13:23.821372+00:00,baseline,,,,
+57604adf1206f737a8582d36,1,2018-05-23T00:01:56.209547+00:00,baseline,,,,
+57604adf1206f737a8582d36,2,2018-08-01T03:01:22.085950+00:00,no_change,,,,
+8jtttj7zWkqj3CDrPW5Mtyg1,1,2020-11-24T03:13:22.342499+00:00,baseline,,,,
+8jtttj7zWkqj3CDrPW5Mtyg1,2,2021-02-26T20:25:58.039721+00:00,no_change,,,,
+QLgiMoC8It4d6cDW9tvSV1AA,1,2018-07-20T18:35:46.469713+00:00,baseline,,,,
+e7sX3dyPycCQ0BcGMTGxhZDX,1,2018-07-20T13:49:42.817760+00:00,baseline,,,,
+hxNM49bqoNR0CC328HNlwcQa,1,2019-01-11T21:02:14.808427+00:00,baseline,,,,
+mntepkl7EkbUVtRcOJUPNY07,1,2021-02-26T20:21:59.723110+00:00,baseline,,,,
+mntepkl7EkbUVtRcOJUPNY07,2,2021-02-26T20:28:54.452611+00:00,added_question,124aeb0b-69be-4c98-904b-1e83f16c2ccc,__question__,,"{""display_if"": null, ""max"": ""10"", ""min"": ""0"", ""question_id"": ""124aeb0b-69be-4c98-904b-1e83f16c2ccc"", ""question_text"": ""This is a slider test question. Move the slider to 7."", ""question_type"": ""slider""}"
+mntepkl7EkbUVtRcOJUPNY07,2,2021-02-26T20:28:54.452611+00:00,added_question,871ce47b-77e0-4862-e473-267c426261eb,__question__,,"{""display_if"": null, ""question_id"": ""871ce47b-77e0-4862-e473-267c426261eb"", ""question_text"": ""Zoe's Test Survey"", ""question_type"": ""info_text_box""}"
+mntepkl7EkbUVtRcOJUPNY07,2,2021-02-26T20:28:54.452611+00:00,added_question,a8e639e2-2f53-4f79-d0b6-703a0360d629,__question__,,"{""answers"": [{""text"": ""Red""}, {""text"": ""Blue""}], ""display_if"": null, ""question_id"": ""a8e639e2-2f53-4f79-d0b6-703a0360d629"", ""question_text"": ""This is a branching logic test question."", ""question_type"": ""radio_button""}"
+mntepkl7EkbUVtRcOJUPNY07,2,2021-02-26T20:28:54.452611+00:00,added_question,e63af6c3-8bc1-4a4e-8706-f30754584ed6,__question__,,"{""answers"": [{""text"": ""No""}, {""text"": ""Yes""}], ""display_if"": {""=="": [""a8e639e2-2f53-4f79-d0b6-703a0360d629"", 0]}, ""question_id"": ""e63af6c3-8bc1-4a4e-8706-f30754584ed6"", ""question_text"": ""Did you press \""red\""?"", ""question_type"": ""radio_button""}"
+mntepkl7EkbUVtRcOJUPNY07,2,2021-02-26T20:28:54.452611+00:00,added_question,f6b15952-a17f-4cac-d8ee-2c7296ab3891,__question__,,"{""answers"": [{""text"": ""No""}, {""text"": ""Yes""}], ""display_if"": {""=="": [""a8e639e2-2f53-4f79-d0b6-703a0360d629"", 1]}, ""question_id"": ""f6b15952-a17f-4cac-d8ee-2c7296ab3891"", ""question_text"": ""Did you press \""blue\""?"", ""question_type"": ""radio_button""}"

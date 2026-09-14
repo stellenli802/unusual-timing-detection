@@ -1,0 +1,27 @@
+{
+  "study_name": "Helsinki University Vanhatalo Test Study",
+  "study_id": "5a675c0f03d3c4678f9780a6",
+  "study_slug": "helsinki_vanhatalo_test_study",
+  "settings": "Helsinki_University_Vanhatalo_Test_Study_surveys_and_settings.json",
+  "intervention": "5a675c0f03d3c4678f9780a6_intervention_data.json",
+  "history": "5a675c0f03d3c4678f9780a6_surveys_history_data.json",
+  "timezone": "America/New_York",
+  "time_start": "2016-03-01",
+  "time_end": "2026-07-26",
+  "streams": [
+    "survey_answers",
+    "survey_timings"
+  ],
+  "config_paths": {
+    "settings": "/Users/stellenshun.li/Desktop/Harvard/Thesis/src/codex_beiwe/studies/helsinki_vanhatalo_test_study/config/study_settings.json",
+    "intervention": "/Users/stellenshun.li/Desktop/Harvard/Thesis/src/codex_beiwe/studies/helsinki_vanhatalo_test_study/config/interventions.json",
+    "history": "/Users/stellenshun.li/Desktop/Harvard/Thesis/src/codex_beiwe/studies/helsinki_vanhatalo_test_study/config/survey_edits_history.json"
+  },
+  "status": "complete",
+  "excluded_analyses": [
+    "gps",
+    "communication",
+    "accelerometer",
+    "survey_quality"
+  ]
+}

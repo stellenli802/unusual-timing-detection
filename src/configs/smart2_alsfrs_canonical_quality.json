@@ -1,0 +1,20 @@
+{
+  "input_csv": "../outputs/smart2_fast_state_screen/fast_state_item_reference_panel.csv",
+  "output_dir": "../outputs/smart2_generalized_quality_run",
+  "columns": {
+    "instance_id": "wave_id",
+    "participant_id": "user_id",
+    "question_id": "question_id",
+    "duration_seconds": "response_duration_seconds",
+    "instance_number": "alsfrs_instance",
+    "instance_time": "submit_time",
+    "platform": "platform",
+    "reference_residual": "reference_residual"
+  },
+  "completeness": {
+    "expected_answered_items": 13,
+    "required_question_ids": [],
+    "one_of_groups": []
+  },
+  "tail_threshold": 0.1
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "study": "helsinki_vanhatalo_test_study",
+    "participants_with_answers": 7,
+    "surveys_with_answers": 1,
+    "answer_rows": 384,
+    "instances": 192,
+    "completion_status_counts": {
+      "complete_by_candidate_rule": 192
+    },
+    "note": "Completion labels are configuration-aware candidate rules. 'needs_manual_review' preserves uncertainty about historical form matching or unsupported branching."
+  },
+  {
+    "study": "mgh_parks_smart_covid_19",
+    "participants_with_answers": 25,
+    "surveys_with_answers": 2,
+    "answer_rows": 2208,
+    "instances": 172,
+    "completion_status_counts": {
+      "complete_by_candidate_rule": 111,
+      "needs_manual_review": 36,
+      "incomplete_by_candidate_rule": 25
+    },
+    "note": "Completion labels are configuration-aware candidate rules. 'needs_manual_review' preserves uncertainty about historical form matching or unsupported branching."
+  },
+  {
+    "study": "ucsd_little_rds_study",
+    "participants_with_answers": 1,
+    "surveys_with_answers": 1,
+    "answer_rows": 2,
+    "instances": 2,
+    "completion_status_counts": {
+      "complete_by_candidate_rule": 2
+    },
+    "note": "Completion labels are configuration-aware candidate rules. 'needs_manual_review' preserves uncertainty about historical form matching or unsupported branching."
+  }
+]

@@ -1,0 +1,6 @@
+study_name,study_id,study_slug,time_start,time_end,timezone,configuration_status,data_status,survey_stats_status,notes
+MGH Parks SMART COVID-19 Study,po9C2MYg8jZrySopcRFFFoBJ,mgh_parks_smart_covid_19,2016-03-01,2026-07-26,America/New_York,complete,complete,complete,survey_answers and survey_timings only; survey stats require downloaded participant folders
+Helsinki University Vanhatalo Test Study,5a675c0f03d3c4678f9780a6,helsinki_vanhatalo_test_study,2016-03-01,2026-07-26,America/New_York,complete,complete,complete,survey_answers and survey_timings only; survey stats require downloaded participant folders
+UCSD Little RDS Study,5a3a862503d3c42e3217bb90,ucsd_little_rds_study,2016-03-01,2026-07-26,America/New_York,complete,complete,complete,survey_answers and survey_timings only; survey stats require downloaded participant folders
+phebe_1,rqgHQLEhm20NNj6DEh1OQ4eF,phebe_1,2016-03-01,2026-07-26,unknown,pending,not_run,not_run,Awaiting Study Settings Intervention and Survey Edits History JSON exports
+BIDMC Torous ALZ,5a70aff503d3c468907c2f91,bidmc_torous_alz,2016-03-01,2026-07-26,unknown,pending,not_run,not_run,Awaiting Study Settings Intervention and Survey Edits History JSON exports
