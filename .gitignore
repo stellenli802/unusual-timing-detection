@@ -1,83 +1,17 @@
-# ==================================================
-# RAW / RESTRICTED RESEARCH DATA
-# ==================================================
-
-raw_data/
-raw_data_old/
-raw_data_yale/
-raw_data_smart2/
-raw_data_northeastern_pregnancy/
-
-# Catch raw_data directories anywhere inside project
-**/raw_data/
-**/raw_data
-
-
-# ==================================================
-# PARTICIPANT / STUDY DATA EXPORTS
-# ==================================================
-
-# Match these files anywhere in the repository
-**/*_intervention_data.json
-**/*_surveys_history_data.json
-
-
-# ==================================================
-# DERIVED PARTICIPANT-LEVEL OUTPUTS
-# ==================================================
-
-**/processing_output/
-data_intermediate/
-survey_output/
-survey_output_old/
-outputs/
-
-
-# ==================================================
-# TEMP / GENERATED ARTIFACTS
-# ==================================================
-
-src/.tmp_*/
-src/**/.tmp_*/
-
-src/sing_burst_presentation/scratch/
-src/sing_burst_presentation/node_modules/
-
-cache/
-tmp/
-
-
-# ==================================================
-# OFFICE TEMP FILES
-# ==================================================
-
-~$*
-**/~$*
-
-
-# ==================================================
-# SECRETS
-# ==================================================
-
-.env
-*.pem
-*.key
-credentials*
-secrets/
-
-
-# ==================================================
-# R / PYTHON / MACOS
-# ==================================================
-
-.Rhistory
-.RData
-.Ruserdata
-.Rproj.user/
-
-__pycache__/
-*.pyc
-.venv/
-venv/
-
-.DS_Store
+# Only reviewed source and synthetic examples belong in the release.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/Thesis_pipeline.ipynb
+!/study_pipeline.py
+!/benchmark.py
+!/demo.py
+!/full_study_timing_shifts.py
+!/benchmark_summary.csv
+!/example_output.csv
+!/codex_beiwe/
+/codex_beiwe/*
+!/codex_beiwe/__init__.py
+!/codex_beiwe/timing_reconstruction.py
+!/codex_beiwe/test_timing_reconstruction.py

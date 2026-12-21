@@ -1,0 +1,4 @@
+scenario,fast_tail_score,change_point_score,fast_tail_flag,change_point_flag
+no change,1.133225,1.115102,False,False
+one fast epoch,8.243412,1.903242,True,False
+sustained speeding,3.133225,3.060584,False,False

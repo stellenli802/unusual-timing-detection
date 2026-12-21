@@ -1,6 +1,0 @@
-{
-  "study_name": "phebe_1",
-  "study_id": "rqgHQLEhm20NNj6DEh1OQ4eF",
-  "status": "configuration_pending",
-  "required_files": ["study_settings.json", "interventions.json", "survey_edits_history.json"]
-}
